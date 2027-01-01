@@ -806,6 +806,19 @@
       },
       "assignedClickupId": "86e2pr5nw",
       "title": "Ideation -> Creative | Naming Convention"
+    },
+    {
+      "featureId": "ticket-86e1u14xx",
+      "reason": [
+        "unassigned-feature",
+        "unassigned-codepaths",
+        "unassigned-figma"
+      ],
+      "partial": {
+        "codePaths": []
+      },
+      "assignedClickupId": "86e1u14xx",
+      "title": "Actor Draft could recycle Actor Avatar concept"
     }
   ]
 }
